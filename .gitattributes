@@ -6,30 +6,24 @@
 .editorconfig    export-ignore
 .pre-commit-config.yaml export-ignore
 .typos.toml      export-ignore
-
 # Custom attribute to mark sources as using our C code style.
 [attr]our-c-style  whitespace=tab-in-indent  format.clang-format=18
-
 # Custom attribute to mark sources as generated.
 # Do not perform whitespace checks.  Do not format.
 [attr]generated  whitespace=-tab-in-indent,-indent-with-non-tab -format.clang-format
-
 # Custom attribute to mark files as TABs indented.
 [attr]tab-indent whitespace=-tab-in-indent
-
 bootstrap        eol=lf
 configure        eol=lf
 *.[1-9]          eol=lf
 *.bash           eol=lf
 *.sh             eol=lf
 *.sh.in          eol=lf
-
 *.bat            eol=crlf
 *.bat.in         eol=crlf
 *.cmd            eol=crlf
 *.sln            eol=crlf
 *.vcproj         eol=crlf
-
 Makefile         tab-indent
 Makefile.in      tab-indent
 NSIS.template.in tab-indent
@@ -47,11 +41,9 @@ coverage.xml.in  tab-indent
 *.xib            tab-indent
 *.make           tab-indent
 .hooks-config    tab-indent
-
 *.pfx            -text
 *.png            -text
 *.png.in         -text
-
 *.c              our-c-style
 *.cc             our-c-style
 *.cpp            our-c-style
@@ -65,7 +57,7 @@ coverage.xml.in  tab-indent
 *.hxx            our-c-style
 *.notcu          our-c-style
 *.tcc            our-c-style
-
 *.cmake          whitespace=tab-in-indent
 *.rst            whitespace=tab-in-indent conflict-marker-size=79
 *.txt            whitespace=tab-in-indent
+build/Source/libCMakeLib.a filter=lfs diff=lfs merge=lfs -text
